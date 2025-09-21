@@ -4,7 +4,7 @@ public class Caminhao extends TransporteTerrestre {
 
 	private String tipoCarga;
 
-	Caminhao(Float taxa, Float taxaPeso, Float capacidadeKg, Float velocidadeMedia, Integer numeroEixos,
+	public Caminhao(Float taxa, Float taxaPeso, Float capacidadeKg, Float velocidadeMedia, Integer numeroEixos,
 			String tipoCombustivel, String tipoCarga) {
 		super(taxa, taxaPeso, capacidadeKg, velocidadeMedia, numeroEixos, tipoCombustivel);
 		this.tipoCarga = tipoCarga;

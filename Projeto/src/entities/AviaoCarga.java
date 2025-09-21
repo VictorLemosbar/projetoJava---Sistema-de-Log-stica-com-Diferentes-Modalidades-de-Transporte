@@ -4,14 +4,16 @@ public class AviaoCarga extends TransporteAereo{
 	
 	private Float autonomiaHoras;
 	
-	AviaoCarga(Float capacidadeKg, Float velocidadeMedia,Float altitudeMax,Float taxaSegurança, Float autonomiaHoras) {
-		super(capacidadeKg, velocidadeMedia, altitudeMax,taxaSegurança);
+	public AviaoCarga(Float taxaPeso,Float taxa, Float capacidadeKg, Float velocidadeMedia,Float altitudeMax,Float taxaSegurança, Float autonomiaHoras) {
+		super(taxaPeso, taxa, capacidadeKg,velocidadeMedia, altitudeMax,taxaSegurança);
 		this.autonomiaHoras = autonomiaHoras;
 	}
 	
 	AviaoCarga() {
 		super();
 	}
+	
+	
 
 	public Float getAutonomiaHoras() {
 		return autonomiaHoras;
@@ -23,7 +25,7 @@ public class AviaoCarga extends TransporteAereo{
 	
 	@Override
 	public Float calcularFrete(Float distancia, Float peso) {
-		return super.calcularPrazo(distancia) + getAutonomiaHoras();
+		return super.calcularFrete(distancia, peso) + getTaxaSegurança() * (float)1.10;
 	}
 	
 	@Override

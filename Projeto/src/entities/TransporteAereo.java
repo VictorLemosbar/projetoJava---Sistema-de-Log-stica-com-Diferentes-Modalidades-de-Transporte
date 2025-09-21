@@ -5,8 +5,8 @@ public class TransporteAereo  extends Transporte{
 	private Float altitudeMax;
 	private Float taxaSegurança;
 	
-	TransporteAereo(Float capacidadeKg, Float velocidadeMedia, Float altitudeMax, Float taxaSegurança) {
-		super(capacidadeKg, velocidadeMedia);
+	TransporteAereo(Float taxaPeso,Float taxa, Float capacidadeKg, Float velocidadeMedia, Float altitudeMax, Float taxaSegurança) {
+		super(taxaPeso, taxa, capacidadeKg,velocidadeMedia);
 		this.altitudeMax = altitudeMax;
 		this.taxaSegurança = taxaSegurança;
 	}
